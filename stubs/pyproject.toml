@@ -37,9 +37,9 @@ classifiers = [
 ]
 urls.Documentation = "https://docs.oracle.com/en/java/javase/17/docs/api/index.html"
 urls.Funding = "https://github.com/sponsors/cesarcoatl"
-urls.Homepage = "https://github.com/ignition-devs/java-api"
-urls.Source = "https://github.com/ignition-devs/java-api/tree/17"
-urls.Tracker = "https://github.com/ignition-devs/java-api/issues"
+urls.Homepage = "https://github.com/coatl-dev/java-api"
+urls.Source = "https://github.com/coatl-dev/java-api/tree/17"
+urls.Tracker = "https://github.com/coatl-dev/java-api/issues"
 
 [tool.setuptools]
 package-dir = { "" = "stubs" }

@@ -4,9 +4,8 @@
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/java-api)](https://pypi.org/project/java-api/)
 [![PyPI - Version](https://img.shields.io/pypi/v/java-api)](https://pypi.org/project/java-api/)
 [![PyPI - Downloads](https://static.pepy.tech/badge/java-api)](https://pepy.tech/projects/java-api)
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/ignition-devs/java-api/main.svg)](https://results.pre-commit.ci/latest/github/ignition-devs/java-api/main)
-[![ci](https://github.com/ignition-devs/java-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ignition-devs/java-api/actions/workflows/ci.yml)
-[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/ignition-devs/discussions)
+[![ci](https://github.com/coatl-dev/java-api/actions/workflows/ci.yml/badge.svg?branch=17)](https://github.com/coatl-dev/java-api/actions/workflows/ci.yml)
+[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/coatl-dev/discussions)
 
 java-api is a Python package that allows developers to get code completion
 for Java 17 API Specification functions and classes in their IDE of choice.
@@ -108,10 +107,10 @@ See the [LICENSE].
 This project has adopted the [Microsoft Open Source Code of Conduct].
 
 <!-- Links -->
-[CONTRIBUTING.md]: https://github.com/ignition-devs/java-api/blob/main/CONTRIBUTING.md#contributing-to-java-api
-[CONTRIBUTORS]: https://github.com/ignition-devs/java-api/graphs/contributors
-[Discussions]: https://github.com/orgs/ignition-devs/discussions
+[CONTRIBUTING.md]: https://github.com/coatl-dev/java-api/blob/17/CONTRIBUTING.md#contributing-to-java-api
+[CONTRIBUTORS]: https://github.com/coatl-dev/java-api/graphs/contributors
+[Discussions]: https://github.com/orgs/coatl-dev/discussions
 [`java-api-stubs`]: https://pypi.org/project/java-api-stubs/
-[LICENSE]: https://github.com/ignition-devs/java-api/blob/main/LICENSE
+[LICENSE]: https://github.com/coatl-dev/java-api/blob/17/LICENSE
 [Microsoft Open Source Code of Conduct]: https://opensource.microsoft.com/codeofconduct/
 [Python 2.7.18]: https://www.python.org/downloads/release/python-2718/
