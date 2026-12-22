@@ -4,7 +4,7 @@
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/java-api-stubs)](https://pypi.org/project/java-api-stubs/)
 [![PyPI - Version](https://img.shields.io/pypi/v/java-api-stubs)](https://pypi.org/project/java-api-stubs/)
 [![PyPI - Downloads](https://pepy.tech/badge/java-api-stubs)](https://pepy.tech/project/java-api-stubs)
-[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/ignition-devs/discussions)
+[![Join us on GitHub discussions](https://img.shields.io/badge/github-discussions-informational)](https://github.com/orgs/coatl-dev/discussions)
 
 This package contains a collection of [stubs] for [`java-api`]. These
 files were generated using `mypy`'s [`stubgen`].
@@ -59,11 +59,11 @@ See the [LICENSE].
 See [CODE_OF_CONDUCT.md].
 
 <!-- Links -->
-[CODE_OF_CONDUCT.md]: https://github.com/ignition-devs/.github/blob/main/CODE_OF_CONDUCT.md
-[CONTRIBUTING.md]: https://github.com/ignition-devs/java-api/blob/main/CONTRIBUTING.md
-[contributors]: https://github.com/ignition-devs/java-api/graphs/contributors
-[Discussions]: https://github.com/orgs/ignition-devs/discussions
-[`java-api`]: https://github.com/ignition-devs/java-api
-[LICENSE]: https://github.com/ignition-devs/java-api/blob/main/LICENSE
+[CODE_OF_CONDUCT.md]: https://github.com/coatl-dev/.github/blob/coatl/CODE_OF_CONDUCT.md
+[CONTRIBUTING.md]: https://github.com/coatl-dev/java-api/blob/25/CONTRIBUTING.md
+[contributors]: https://github.com/coatl-dev/java-api/graphs/contributors
+[Discussions]: https://github.com/orgs/coatl-dev/discussions
+[`java-api`]: https://github.com/coatl-dev/java-api
+[LICENSE]: https://github.com/coatl-dev/java-api/blob/25/LICENSE
 [`stubgen`]: https://coatl-mypy.readthedocs.io/en/v0.971/stubgen.html
 [stubs]: https://www.python.org/dev/peps/pep-484/
