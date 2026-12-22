@@ -20,12 +20,12 @@ jobs:
           ref: ${{ github.event.release.tag_name }}
 
       - name: Upload package to PyPI
-        uses: coatl-dev/actions/pypi-upload@c339f0299e21b3b28b42414e3ea474d33468713c # v7.1.5
+        uses: coatl-dev/actions/pypi-upload@b3c36c73dc16c5ef69450c65c576ec21732ccc78 # v7.1.7
         with:
           password: ${{ secrets.PYPI_API_TOKEN_JAVA_API_PKG }}
 
       - name: Upload stubs to PyPI
-        uses: coatl-dev/actions/pypi-upload@c339f0299e21b3b28b42414e3ea474d33468713c # v7.1.5
+        uses: coatl-dev/actions/pypi-upload@b3c36c73dc16c5ef69450c65c576ec21732ccc78 # v7.1.7
         with:
           python-version: '3.12'
           password: ${{ secrets.PYPI_API_TOKEN_JAVA_API_STUBS }}
