@@ -232,12 +232,12 @@ Refs: 2a50de4
 <!-- Links -->
 ["50/72 rule"]: https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 [Black code style]: https://github.com/psf/black/blob/main/docs/the_black_code_style/index.rst
-[Code of Conduct]: https://github.com/ignition-devs/.github/blob/main/CODE_OF_CONDUCT.md
+[Code of Conduct]: https://github.com/coatl-dev/.github/blob/coatl/CODE_OF_CONDUCT.md
 [Commit Message Footer]: #commit-message-footer
 [Commit Message Format]: #commit-message-format
 [`commitizen`]: https://commitizen-tools.github.io/commitizen/
 [Conventional Commits specification]: https://conventionalcommits.org/
-[Discussions]: https://github.com/orgs/ignition-devs/discussions
+[Discussions]: https://github.com/orgs/coatl-dev/discussions
 [GitHub flow]: https://guides.github.com/introduction/flow/
 [`pre-commit`]: https://pre-commit.com/
 [`pylint`]: https://pylint.readthedocs.io/en/latest/

@@ -1,10 +1,10 @@
 {
   "name": "java-api-25",
-  "image": "quay.io/ignition-devs/devcontainer-base:python",
+  "image": "quay.io/coatldev/ignition-devcontainer-base:python",
   "workspaceMount": "source=${localWorkspaceFolder},target=${containerWorkspaceFolder},type=bind",
   "workspaceFolder": "/workspaces/java-api",
   "mounts": [
-    "source=pre-commit-cache,target=/root/.cache/pre-commit,type=volume",
+    "source=prek-cache,target=/root/.cache/prek,type=volume",
     "source=java-api-25-tox,target=${containerWorkspaceFolder}/.tox,type=volume",
     "source=java-api-25-tox-stubs,target=${containerWorkspaceFolder}/stubs/.tox,type=volume"
   ],
@@ -21,7 +21,7 @@
     }
   },
   "postCreateCommand": {
-    "pre-commit": "pre-commit install --hook-type pre-commit --hook-type commit-msg --hook-type pre-push",
+    "prek": "prek install",
     "dev-requirements": "python2 -m pip install --requirement requirements.txt"
   }
 }
